@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   description:
     'Premium portfolio of Mohammed Anfas, a full stack developer, software engineer, and AI enthusiast from Kerala, India.',
   keywords: ['Mohammed Anfas', 'Full Stack Developer', 'Software Engineer', 'AI Enthusiast', 'Next.js', 'Python', 'Kerala'],
-  authors: [{ name: 'Mohammed Anfas', url: 'https://linkedin.com/in/m-anfas-connect' }],
+  authors: [{ name: 'Mohammed Anfas', url: 'https://www.linkedin.com/in/mohammed-anfas-j' }],
   openGraph: {
     title: 'Mohammed Anfas - Full Stack Developer & AI Enthusiast',
     description: 'Explore projects, skills, education, and contact details for Mohammed Anfas.',
@@ -34,7 +34,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               jobTitle: 'Full Stack Developer',
               description: 'Full Stack Developer, Software Engineer, and AI Enthusiast from Kerala, India',
               email: 'mohammedanfas012@gmail.com',
-              sameAs: ['https://linkedin.com/in/m-anfas-connect', 'https://github.com/m-anfas'],
+              sameAs: ['https://www.linkedin.com/in/mohammed-anfas-j', 'https://github.com/anfasmohammed001-star'],
             }),
           }}
         />

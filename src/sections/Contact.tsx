@@ -8,8 +8,8 @@ import { PERSONAL } from '@/data/portfolio';
 
 const channels = [
   { label: 'Email', value: PERSONAL.email, href: `mailto:${PERSONAL.email}`, icon: Mail },
-  { label: 'LinkedIn', value: 'm-anfas-connect', href: PERSONAL.linkedin, icon: Linkedin },
-  { label: 'GitHub', value: 'm-anfas', href: PERSONAL.github, icon: Github },
+  { label: 'LinkedIn', value: 'mohammed-anfas-j', href: PERSONAL.linkedin, icon: Linkedin },
+  { label: 'GitHub', value: 'anfasmohammed001-star', href: PERSONAL.github, icon: Github },
   { label: 'WhatsApp', value: 'Message directly', href: PERSONAL.whatsapp, icon: MessageCircle },
 ];
 

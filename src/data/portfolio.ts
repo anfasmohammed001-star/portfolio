@@ -5,10 +5,10 @@ export const PERSONAL = {
   title: 'Full Stack Developer | Software Engineer | AI Enthusiast',
   location: 'Kerala, India',
   email: 'mohammedanfas012@gmail.com',
-  phone: '+91 9876543210',
-  whatsapp: 'https://wa.me/919876543210',
-  linkedin: 'https://linkedin.com/in/m-anfas-connect',
-  github: 'https://github.com/m-anfas',
+  phone: '+91 8921485944',
+  whatsapp: 'https://wa.me/918921485944',
+  linkedin: 'https://www.linkedin.com/in/mohammed-anfas-j',
+  github: 'https://github.com/anfasmohammed001-star',
   objective:
     'I design and build reliable web products, data-aware systems, and AI-assisted experiences with a focus on clean architecture, polished interfaces, and measurable business value.',
   story:
@@ -16,7 +16,7 @@ export const PERSONAL = {
 };
 
 export const STATS = [
-  { label: 'Projects', value: '03+' },
+  { label: 'Projects', value: '04+' },
   { label: 'Certifications', value: '03' },
   { label: 'Core Skills', value: '18+' },
   { label: 'Client Ops', value: '01 yr' },
@@ -140,11 +140,11 @@ export const PROJECTS = [
     impact: 'Designed for fast service discovery, accountable worker flows, and admin visibility.',
     tech: ['Python', 'PHP', 'PostgreSQL', 'RLS', 'CDC', 'Role-Based Access'],
     features: ['Real-time booking model', 'Worker/customer/admin roles', 'Secure data policies', 'Operational reporting'],
-    github: 'https://github.com/m-anfas',
+    github: 'https://github.com/anfasmohammed001-star/WBSP.git',
     demo: '#contact',
   },
   {
-    name: 'KPI Operations Dashboard',
+    name: 'Client Service Reporting System',
     fullName: 'Client Service Reporting System',
     category: 'Analytics Automation',
     image: '/images/avatar-fallback.png',
@@ -153,7 +153,7 @@ export const PROJECTS = [
     impact: 'Reduced manual reporting effort and improved management readability.',
     tech: ['Excel', 'SQL', 'Python', 'Data Cleaning', 'Reporting'],
     features: ['Monthly KPI tracking', 'Data validation', 'Client status summaries', 'Actionable reporting'],
-    github: 'https://github.com/m-anfas',
+    github: 'https://github.com/anfasmohammed001-star/Client-Service-Reporting-System.git',
     demo: '#contact',
   },
   {
@@ -166,7 +166,20 @@ export const PROJECTS = [
     impact: 'Turns a static portfolio into a more memorable recruiter and client experience.',
     tech: ['Next.js', 'Framer Motion', 'AI UX', 'Content Systems'],
     features: ['Guided Q&A', 'Portfolio knowledge base', 'Smooth interactions', 'Contact routing'],
-    github: 'https://github.com/m-anfas',
+    github: 'https://github.com/anfasmohammed001-star/portfolio.git',
+    demo: '#contact',
+  },
+  {
+    name: 'AGRO',
+    fullName: 'AGRO - Smart Agriculture Platform',
+    category: 'Full Stack & IoT Web App',
+    image: '/images/avatar-fallback.png',
+    description:
+      'An agricultural platform designed to optimize farming operations with crop analytics, weather tracking, and soil moisture monitoring dashboards.',
+    impact: 'Provides farmers and consultants with structured, data-driven farming insights.',
+    tech: ['React', 'Next.js', 'Python', 'Tailwind CSS', 'SQL'],
+    features: ['Crop analytics dashboard', 'Real-time sensor graphs', 'Weather forecast widgets', 'Actionable soil reports'],
+    github: 'https://github.com/anfasmohammed001-star/AGRO.git',
     demo: '#contact',
   },
 ];
@@ -223,6 +236,6 @@ export const CHAT_FAQ = [
   {
     keywords: ['contact', 'hire', 'email', 'reach'],
     answer:
-      'You can reach Mohammed Anfas at mohammedanfas012@gmail.com or connect on LinkedIn at linkedin.com/in/m-anfas-connect.',
+      'You can reach Mohammed Anfas at mohammedanfas012@gmail.com or connect on LinkedIn at linkedin.com/in/mohammed-anfas-j.',
   },
 ];
