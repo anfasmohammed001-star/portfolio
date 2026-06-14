@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useRef } from 'react';
+import Image from 'next/image';
 
 interface AvatarPlayerProps {
   src?: string;
@@ -11,7 +12,7 @@ interface AvatarPlayerProps {
 
 export default function AvatarPlayer({
   src,
-  fallbackSrc = '/images/avatar-fallback.png',
+  fallbackSrc = '/images/avatar.jpg',
   className = '',
   autoPlay = true,
 }: AvatarPlayerProps) {
@@ -41,14 +42,12 @@ export default function AvatarPlayer({
   if (!src) {
     return (
       <div ref={containerRef} className={`relative ${className}`}>
-        <img
+        <Image
           src={fallbackSrc}
           alt="Mohammed Anfas"
-          className="w-full h-full object-cover rounded-2xl"
-          onError={(e) => {
-            // If fallback image also fails, show gradient placeholder
-            (e.target as HTMLImageElement).style.display = 'none';
-          }}
+          width={480}
+          height={640}
+          className="w-full h-full object-cover object-top rounded-2xl"
         />
         {/* Glow ring */}
         <div className="absolute inset-0 rounded-2xl ring-2 ring-sky-500/30 pointer-events-none" />
@@ -63,8 +62,9 @@ export default function AvatarPlayer({
         src={src}
         muted
         playsInline
-        loop={false}
+        loop={autoPlay}
         preload="metadata"
+        autoPlay={autoPlay}
         className="w-full h-full object-cover rounded-2xl"
         onError={() => {
           // Hide video and show fallback on error
@@ -72,7 +72,7 @@ export default function AvatarPlayer({
         }}
       >
         <source src={src} type="video/mp4" />
-        <img src={fallbackSrc} alt="Mohammed Anfas" className="w-full h-full object-cover rounded-2xl" />
+        <Image src={fallbackSrc} alt="Mohammed Anfas" width={480} height={640} className="w-full h-full object-cover object-top rounded-2xl" />
       </video>
       {/* Glow ring */}
       <div className="absolute inset-0 rounded-2xl ring-2 ring-sky-500/30 pointer-events-none" />

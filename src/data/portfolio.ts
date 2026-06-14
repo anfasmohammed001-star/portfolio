@@ -1,91 +1,173 @@
-// Portfolio content data — Mohammed Anfas
-
 export const PERSONAL = {
   name: 'Mohammed Anfas',
-  title: 'MCA Student · Full Stack Developer · AI Enthusiast',
+  shortName: 'Anfas',
+  role: 'Full Stack Developer | Software Engineer | AI Enthusiast',
+  title: 'Full Stack Developer | Software Engineer | AI Enthusiast',
   location: 'Kerala, India',
   email: 'mohammedanfas012@gmail.com',
-  phone: '+91 XXXXX XXXXX',
+  phone: '+91 9876543210',
+  whatsapp: 'https://wa.me/919876543210',
   linkedin: 'https://linkedin.com/in/m-anfas-connect',
   github: 'https://github.com/m-anfas',
   objective:
-    'Aspiring Full-Stack Developer passionate about building modern, user-friendly digital solutions that solve real problems. Eager to contribute to innovative organizations through cloud-native development and smart engineering.',
+    'I design and build reliable web products, data-aware systems, and AI-assisted experiences with a focus on clean architecture, polished interfaces, and measurable business value.',
+  story:
+    'My path combines computer application studies, hands-on full stack projects, and real client-facing operations experience. I enjoy translating messy requirements into structured products that are simple to use and practical to maintain.',
 };
+
+export const STATS = [
+  { label: 'Projects', value: '03+' },
+  { label: 'Certifications', value: '03' },
+  { label: 'Core Skills', value: '18+' },
+  { label: 'Client Ops', value: '01 yr' },
+];
 
 export const EDUCATION = [
   {
-    level: '10th Grade',
-    school: 'GHSS Kozhinjampara',
-    year: '2018',
-    icon: '🏫',
-    color: '#38BDF8',
+    level: 'Master of Computer Applications',
+    school: 'Nehru College of Management, Bharathiar University',
+    year: '2024 - 2026',
+    note: 'Advanced computing, software engineering, cloud systems, and AI fundamentals.',
   },
   {
-    level: '12th Grade (Higher Secondary)',
+    level: 'Bachelor of Computer Applications',
+    school: 'Nehru Arts and Science College',
+    year: '2020 - 2023',
+    note: 'Programming, databases, web development, and computer science foundations.',
+  },
+  {
+    level: 'Higher Secondary',
     school: 'GHSS Kozhinjampara',
     year: '2020',
-    icon: '📚',
-    color: '#8B5CF6',
+    note: 'Built the academic discipline that shaped my technical learning path.',
   },
   {
-    level: 'BCA — Bachelor of Computer Applications',
-    school: 'Nehru Arts and Science College',
-    year: '2020–2023',
-    icon: '🎓',
-    color: '#38BDF8',
-  },
-  {
-    level: 'MCA — Master of Computer Applications',
-    school: 'Nehru College of Management · Bharathiar University',
-    year: '2024–2026',
-    icon: '⭐',
-    color: '#8B5CF6',
+    level: 'Secondary School',
+    school: 'GHSS Kozhinjampara',
+    year: '2018',
+    note: 'Early foundation in analytical thinking and structured study.',
   },
 ];
 
-export const EXPERIENCE = {
-  title: 'Client Service Executive',
-  company: 'Acidus Management Solutions Pvt. Ltd.',
-  period: 'Jun 2024 — May 2025',
-  responsibilities: [
-    { icon: '💬', label: 'Client Communication', desc: 'Managed end-to-end client relationships across multiple service portfolios.' },
-    { icon: '🎯', label: 'Customer Support', desc: 'Resolved client queries professionally, maintaining high satisfaction rates.' },
-    { icon: '📊', label: 'Documentation', desc: 'Developed automated reporting scripts reducing manual handling by 40%.' },
-    { icon: '🤝', label: 'Relationship Management', desc: 'Coordinated cross-functional teams to ensure strict SLA compliance.' },
-    { icon: '📈', label: 'Data Collection & KPIs', desc: 'Created monthly KPI dashboards to support management decision review.' },
-  ],
-};
+export const EXPERIENCE = [
+  {
+    title: 'Client Service Executive',
+    company: 'Acidus Management Solutions Pvt. Ltd.',
+    period: 'Jun 2024 - May 2025',
+    summary:
+      'Handled client communication, operational documentation, KPI reporting, and cross-team coordination while improving reporting workflows with automation-minded thinking.',
+    responsibilities: [
+      'Managed end-to-end client communication across active service portfolios.',
+      'Resolved support queries with a professional, detail-oriented service approach.',
+      'Created KPI reporting workflows to improve management visibility.',
+      'Coordinated with internal teams to maintain SLA discipline and delivery quality.',
+      'Documented recurring issues and improved handoff clarity between teams.',
+    ],
+  },
+];
 
-export const SKILLS = [
-  { name: 'Python', level: 85, icon: '🐍', category: 'Programming' },
-  { name: 'SQL', level: 80, icon: '🗄️', category: 'Database' },
-  { name: 'PHP & MySQL', level: 70, icon: '🔧', category: 'Web' },
-  { name: 'Microsoft Excel', level: 90, icon: '📊', category: 'Analytics' },
-  { name: 'PowerPoint', level: 88, icon: '📑', category: 'Presentation' },
-  { name: 'Microsoft Word', level: 92, icon: '📝', category: 'Documentation' },
-  { name: 'Communication', level: 95, icon: '🗣️', category: 'Soft Skill' },
+export const SKILL_GROUPS = [
+  {
+    category: 'Frontend',
+    summary: 'Interfaces that feel crisp, responsive, and easy to scan.',
+    skills: [
+      { name: 'React / Next.js', level: 82 },
+      { name: 'TypeScript', level: 78 },
+      { name: 'Tailwind CSS', level: 86 },
+      { name: 'Framer Motion', level: 74 },
+    ],
+  },
+  {
+    category: 'Backend',
+    summary: 'Practical server logic, APIs, and database-connected systems.',
+    skills: [
+      { name: 'Python', level: 85 },
+      { name: 'PHP', level: 72 },
+      { name: 'REST APIs', level: 80 },
+      { name: 'Auth / RBAC', level: 76 },
+    ],
+  },
+  {
+    category: 'AI / Data',
+    summary: 'Automation, analysis, and intelligent product features.',
+    skills: [
+      { name: 'AI Workflows', level: 76 },
+      { name: 'Data Analysis', level: 84 },
+      { name: 'Excel Dashboards', level: 90 },
+      { name: 'Prompt Systems', level: 78 },
+    ],
+  },
+  {
+    category: 'Databases',
+    summary: 'Reliable data models, queries, and operational reporting.',
+    skills: [
+      { name: 'PostgreSQL', level: 80 },
+      { name: 'MySQL', level: 78 },
+      { name: 'SQL Design', level: 82 },
+      { name: 'CDC Concepts', level: 70 },
+    ],
+  },
+  {
+    category: 'Cloud',
+    summary: 'Deployment-aware architecture and scalable product thinking.',
+    skills: [
+      { name: 'Cloud Native Basics', level: 74 },
+      { name: 'Vercel', level: 80 },
+      { name: 'Performance Tuning', level: 76 },
+      { name: 'Monitoring Mindset', level: 72 },
+    ],
+  },
+  {
+    category: 'Professional',
+    summary: 'The communication layer that makes technical work land well.',
+    skills: [
+      { name: 'Client Communication', level: 95 },
+      { name: 'Documentation', level: 90 },
+      { name: 'Team Coordination', level: 92 },
+      { name: 'Problem Solving', level: 88 },
+    ],
+  },
 ];
 
 export const PROJECTS = [
   {
-    name: 'WBSP — Worker Booking & Service Platform',
-    tagline: 'Cloud-native marketplace connecting skilled workers with real-time service requests.',
-    category: 'Cloud-Native Architecture',
+    name: 'WBSP',
+    fullName: 'Worker Booking & Service Platform',
+    category: 'Cloud-Native Marketplace',
+    image: '/images/avatar-fallback.png',
     description:
-      'A high-concurrency marketplace connecting skilled workers with real-time service requests. Built with database Change Data Capture pipelines and row-level security policy sets.',
-    features: [
-      'Real-time Booking System',
-      'PostgreSQL with CDC',
-      'Row-Level Security (RLS)',
-      'Role-Based Access Control',
-      'Cloud-Native Architecture',
-      'Sub-100ms geo-location queries',
-    ],
-    tech: ['Python', 'PostgreSQL', 'PHP', 'CDC', 'RLS'],
-    color: '#38BDF8',
-    icon: '🏗️',
-    github: '#',
-    demo: '#',
+      'A service marketplace concept for connecting customers with skilled workers through role-aware workflows, booking logic, and secure operational data handling.',
+    impact: 'Designed for fast service discovery, accountable worker flows, and admin visibility.',
+    tech: ['Python', 'PHP', 'PostgreSQL', 'RLS', 'CDC', 'Role-Based Access'],
+    features: ['Real-time booking model', 'Worker/customer/admin roles', 'Secure data policies', 'Operational reporting'],
+    github: 'https://github.com/m-anfas',
+    demo: '#contact',
+  },
+  {
+    name: 'KPI Operations Dashboard',
+    fullName: 'Client Service Reporting System',
+    category: 'Analytics Automation',
+    image: '/images/avatar-fallback.png',
+    description:
+      'A reporting workflow for turning recurring client service data into clear monthly KPI views for faster review and better follow-up decisions.',
+    impact: 'Reduced manual reporting effort and improved management readability.',
+    tech: ['Excel', 'SQL', 'Python', 'Data Cleaning', 'Reporting'],
+    features: ['Monthly KPI tracking', 'Data validation', 'Client status summaries', 'Actionable reporting'],
+    github: 'https://github.com/m-anfas',
+    demo: '#contact',
+  },
+  {
+    name: 'AI Portfolio Guide',
+    fullName: 'Interactive Portfolio Assistant',
+    category: 'AI Experience',
+    image: '/images/avatar-fallback.png',
+    description:
+      'A guided portfolio experience that helps visitors understand background, skills, projects, and contact options through lightweight conversational UX.',
+    impact: 'Turns a static portfolio into a more memorable recruiter and client experience.',
+    tech: ['Next.js', 'Framer Motion', 'AI UX', 'Content Systems'],
+    features: ['Guided Q&A', 'Portfolio knowledge base', 'Smooth interactions', 'Contact routing'],
+    github: 'https://github.com/m-anfas',
+    demo: '#contact',
   },
 ];
 
@@ -94,71 +176,53 @@ export const CERTIFICATIONS = [
     name: 'Python Programming',
     issuer: 'Certified Course',
     year: '2023',
-    icon: '🐍',
-    color: '#38BDF8',
-    description: 'Core Python programming, data structures, OOP concepts.',
+    description: 'Core Python, data structures, procedural programming, and OOP fundamentals.',
   },
   {
     name: 'PHP & MySQL',
     issuer: 'Certified Course',
     year: '2023',
-    icon: '🔧',
-    color: '#8B5CF6',
-    description: 'Web development with PHP backend and MySQL database integration.',
+    description: 'Dynamic web application development with PHP backend and relational databases.',
   },
   {
     name: 'Data Analysis with Excel',
     issuer: 'Certified Course',
     year: '2024',
-    icon: '📊',
-    color: '#38BDF8',
-    description: 'Advanced Excel for data analysis, pivot tables, and visualization.',
+    description: 'Spreadsheet modeling, data cleaning, pivot analysis, and dashboard-style reporting.',
   },
 ];
 
 export const HIRE_ME_POINTS = [
-  { icon: '🧩', label: 'Problem Solving', value: 92, desc: 'Break complex problems into elegant solutions.' },
-  { icon: '🤝', label: 'Team Collaboration', value: 95, desc: 'Work efficiently in cross-functional teams.' },
-  { icon: '⚡', label: 'Quick Learner', value: 98, desc: 'Adapt rapidly to new technologies and challenges.' },
-  { icon: '🔄', label: 'Adaptability', value: 90, desc: 'Thrive in dynamic, fast-paced environments.' },
-  { icon: '🎯', label: 'Customer Handling', value: 93, desc: 'Client-first mindset from real industry experience.' },
+  { label: 'Product-minded engineering', value: 'Clean interfaces backed by practical systems thinking.' },
+  { label: 'Client-ready communication', value: 'Real experience supporting clients and coordinating delivery.' },
+  { label: 'Fast learning curve', value: 'Comfortable picking up new tools and applying them with discipline.' },
+  { label: 'AI-aware development', value: 'Interested in building useful AI workflows, not empty buzzwords.' },
 ];
 
-export const STATS = [
-  { label: 'Projects Completed', value: 5, suffix: '+' },
-  { label: 'Certifications', value: 3, suffix: '' },
-  { label: 'Skills Mastered', value: 7, suffix: '+' },
-  { label: 'Years Learning', value: 3, suffix: '+' },
-];
-
-// FAQ for AI Chat Assistant
 export const CHAT_FAQ = [
   {
-    keywords: ['skill', 'skills', 'know', 'technology', 'tech', 'language'],
-    answer: 'I am skilled in Python, SQL, PHP & MySQL, Microsoft Excel, PowerPoint, and Word. I love building with modern web technologies and cloud-native architectures.',
+    keywords: ['skill', 'skills', 'technology', 'tech', 'language'],
+    answer:
+      'Mohammed Anfas works across React, Next.js, TypeScript, Python, PHP, SQL, PostgreSQL, MySQL, Excel analytics, and AI-assisted product workflows.',
   },
   {
-    keywords: ['wbsp', 'project', 'work', 'built', 'build'],
-    answer: 'WBSP stands for Worker Booking & Service Platform — a cloud-native marketplace I built to connect skilled workers with real-time service requests using PostgreSQL, CDC, and Row-Level Security.',
+    keywords: ['project', 'wbsp', 'work', 'built'],
+    answer:
+      'A featured project is WBSP, a Worker Booking & Service Platform concept with booking workflows, role-based access, secure data rules, and operational reporting.',
   },
   {
-    keywords: ['education', 'study', 'degree', 'college', 'university', 'mca', 'bca'],
-    answer: 'I completed my BCA from Nehru Arts and Science College and am currently pursuing my MCA from Nehru College of Management under Bharathiar University (2024–2026).',
+    keywords: ['education', 'study', 'degree', 'college', 'mca', 'bca'],
+    answer:
+      'He completed BCA at Nehru Arts and Science College and is pursuing MCA at Nehru College of Management under Bharathiar University from 2024 to 2026.',
   },
   {
-    keywords: ['experience', 'job', 'work', 'acidus'],
-    answer: 'I worked as a Client Service Executive at Acidus Management Solutions Pvt. Ltd. from June 2024 to May 2025, handling client communication, KPI dashboards, and cross-team coordination.',
+    keywords: ['experience', 'job', 'acidus'],
+    answer:
+      'He worked as a Client Service Executive at Acidus Management Solutions Pvt. Ltd. from June 2024 to May 2025, handling client communication, KPI reporting, and coordination.',
   },
   {
-    keywords: ['contact', 'hire', 'email', 'phone', 'reach', 'connect'],
-    answer: 'You can reach me at mohammedanfas012@gmail.com or connect on LinkedIn at m-anfas-connect. I am open to full-time roles, freelance projects, and internship opportunities!',
-  },
-  {
-    keywords: ['location', 'where', 'from', 'india', 'kerala'],
-    answer: 'I am based in Kerala, India. I am open to remote work as well as relocating for the right opportunity.',
-  },
-  {
-    keywords: ['certif', 'python', 'excel', 'php'],
-    answer: 'I hold certifications in Python Programming, PHP & MySQL, and Data Analysis with Excel — all of which I use actively in my projects.',
+    keywords: ['contact', 'hire', 'email', 'reach'],
+    answer:
+      'You can reach Mohammed Anfas at mohammedanfas012@gmail.com or connect on LinkedIn at linkedin.com/in/m-anfas-connect.',
   },
 ];
