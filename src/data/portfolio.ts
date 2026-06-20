@@ -16,7 +16,7 @@ export const PERSONAL = {
 };
 
 export const STATS = [
-  { label: 'Projects', value: '04+' },
+  { label: 'Projects', value: '06+' },
   { label: 'Certifications', value: '03' },
   { label: 'Core Skills', value: '18+' },
   { label: 'Client Ops', value: '01 yr' },
@@ -131,6 +131,32 @@ export const SKILL_GROUPS = [
 
 export const PROJECTS = [
   {
+    name: 'PSC-AI',
+    fullName: 'AI-Powered Kerala PSC Parallel Question Generator',
+    category: 'Generative AI & OCR Pipeline',
+    image: '/images/avatar-fallback.png',
+    description:
+      'An MCA Capstone Project generating concept-matched parallel practice questions from Kerala PSC PDFs. Features multi-lingual vision extraction, quality validation, and dynamic PDF compilation.',
+    impact: 'Automates custom exam paper creation with vision OCR, similarity checks, and Noto Sans Malayalam PDF generation.',
+    tech: ['Next.js', 'Flask', 'Gemini 2.0 Flash', 'Vision OCR', 'WeasyPrint', 'Python'],
+    features: ['Vision OCR parser (pdf2image/Poppler)', 'Embeddings-based similarity checks', 'A4 PDF compilation with WeasyPrint', 'Interactive dashboard with Flask APIs'],
+    github: 'https://github.com/anfasmohammed001-star/psc-ai.git',
+    demo: 'https://psc-ai.vercel.app',
+  },
+  {
+    name: 'FinSight',
+    fullName: 'FinSight - Personal Finance Dashboard',
+    category: 'Full Stack Financial Web App',
+    image: '/images/avatar-fallback.png',
+    description:
+      'A personal finance tracker and dashboard that allows users to monitor income, categorize expenses, and extract intelligent rule-based spending insights.',
+    impact: 'Enables seamless personal cash flow monitoring with visual charts, transaction logs, and rule-based budget alerts.',
+    tech: ['Next.js', 'Express', 'Node.js', 'REST APIs', 'Lucide React', 'Tailwind CSS'],
+    features: ['Income & expense categorization', 'Interactive charts & dashboards', 'Intelligent rule-based insights', 'Transaction logging & management'],
+    github: 'https://github.com/anfasmohammed001-star/Fintech-Dashboard.git',
+    demo: 'https://fintech-dashboard-eight-umber.vercel.app',
+  },
+  {
     name: 'WBSP',
     fullName: 'Worker Booking & Service Platform',
     category: 'Cloud-Native Marketplace',
@@ -142,6 +168,19 @@ export const PROJECTS = [
     features: ['Real-time booking model', 'Worker/customer/admin roles', 'Secure data policies', 'Operational reporting'],
     github: 'https://github.com/anfasmohammed001-star/WBSP.git',
     demo: '#contact',
+  },
+  {
+    name: 'AGRO',
+    fullName: 'AGRO - Smart Agriculture Platform',
+    category: 'Full Stack & IoT Web App',
+    image: '/images/avatar-fallback.png',
+    description:
+      'An agricultural platform designed to optimize farming operations with crop analytics, weather tracking, and soil moisture monitoring dashboards.',
+    impact: 'Provides farmers and consultants with structured, data-driven farming insights.',
+    tech: ['React', 'Next.js', 'Python', 'Tailwind CSS', 'SQL'],
+    features: ['Crop analytics dashboard', 'Real-time sensor graphs', 'Weather forecast widgets', 'Actionable soil reports'],
+    github: 'https://github.com/anfasmohammed001-star/AGRO.git',
+    demo: 'https://agro-zeta-tawny.vercel.app',
   },
   {
     name: 'Client Service Reporting System',
@@ -167,20 +206,7 @@ export const PROJECTS = [
     tech: ['Next.js', 'Framer Motion', 'AI UX', 'Content Systems'],
     features: ['Guided Q&A', 'Portfolio knowledge base', 'Smooth interactions', 'Contact routing'],
     github: 'https://github.com/anfasmohammed001-star/portfolio.git',
-    demo: '#contact',
-  },
-  {
-    name: 'AGRO',
-    fullName: 'AGRO - Smart Agriculture Platform',
-    category: 'Full Stack & IoT Web App',
-    image: '/images/avatar-fallback.png',
-    description:
-      'An agricultural platform designed to optimize farming operations with crop analytics, weather tracking, and soil moisture monitoring dashboards.',
-    impact: 'Provides farmers and consultants with structured, data-driven farming insights.',
-    tech: ['React', 'Next.js', 'Python', 'Tailwind CSS', 'SQL'],
-    features: ['Crop analytics dashboard', 'Real-time sensor graphs', 'Weather forecast widgets', 'Actionable soil reports'],
-    github: 'https://github.com/anfasmohammed001-star/AGRO.git',
-    demo: '#contact',
+    demo: 'https://portfolio-gold-kappa-79.vercel.app',
   },
 ];
 
@@ -219,9 +245,9 @@ export const CHAT_FAQ = [
       'Mohammed Anfas works across React, Next.js, TypeScript, Python, PHP, SQL, PostgreSQL, MySQL, Excel analytics, and AI-assisted product workflows.',
   },
   {
-    keywords: ['project', 'wbsp', 'work', 'built'],
+    keywords: ['project', 'projects', 'work', 'built', 'wbsp', 'psc', 'finance', 'fintech', 'agro'],
     answer:
-      'A featured project is WBSP, a Worker Booking & Service Platform concept with booking workflows, role-based access, secure data rules, and operational reporting.',
+      'Mohammed Anfas has built several key projects: PSC-AI (an AI-powered Kerala PSC Parallel Question Generator using Gemini 2.0 Flash Vision), FinSight (a full-stack personal finance tracker), WBSP (Worker Booking & Service Platform), and AGRO (Smart Agriculture Platform).',
   },
   {
     keywords: ['education', 'study', 'degree', 'college', 'mca', 'bca'],
